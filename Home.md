@@ -6,7 +6,7 @@ La programación reactiva aprovecha los flujos de eventos para representar de ma
 En resumen, la programación reactiva se establece como un método efectivo para construir aplicaciones sólidas y eficientes en entornos dinámicos y asincrónicos.
 (MÉXICO, 2023)
 
-> "La programación Reactiva se orienta a programar en base a flujo de datos los cuales se encargan de transmitir los cambios a nuestra aplicación." 
+> "Se orienta a programar en base a flujo de datos, estos se encargan de transmitir los cambios a nuestra aplicación." 
 
 
 
