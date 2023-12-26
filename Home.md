@@ -5,3 +5,10 @@ La programación Reactiva se enfoca en construir software que modela la entrada/
 La programación reactiva aprovecha los flujos de eventos para representar de manera clara y portable los flujos de datos, promoviendo un estilo de programación declarativo en lugar de imperativo, gracias a ello se simplifica la composición y comprensión. Los sistemas reactivos están diseñados para manejar flujos de manera asincrónica, denotando una notable capacidad de adaptación y escalabilidad, optimizando la concurrencia en el proceso. 
 En resumen, la programación reactiva se establece como un método efectivo para construir aplicaciones sólidas y eficientes en entornos dinámicos y asincrónicos.
 (MÉXICO, 2023)
+
+> "La programación Reactiva se orienta a programar en base a flujo de datos los cuales se encargan de transmitir los cambios a nuestra aplicación." 
+
+![](https://www.arquitecturajava.com/wp-content/uploads/RxJsExcel.png)
+
+
+
