@@ -8,9 +8,6 @@ En resumen, la programación reactiva se establece como un método efectivo para
 
 > "La programación Reactiva se orienta a programar en base a flujo de datos los cuales se encargan de transmitir los cambios a nuestra aplicación." 
 
-<p align="center">
-  <img width="250" height="360" src="https://www.arquitecturajava.com/wp-content/uploads/RxJsExcel.png">
-</p>
 
 
 
