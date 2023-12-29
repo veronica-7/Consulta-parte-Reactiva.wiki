@@ -1,1 +1,3 @@
 # Manifiesto Reactivo
+## ¿Qué es el manifiesto reactivo?
+El "Manifiesto Reactivo" es un documento que articula los principios y las prácticas fundamentales de la programación reactiva. Fue creado por un grupo de desarrolladores y líderes de la industria interesados en promover el enfoque reactivo para construir sistemas más robustos, eficientes y escalables. El Manifiesto Reactivo se basa en los principios generales de la programación reactiva y proporciona una guía para el desarrollo de sistemas que se adapten bien a entornos cambiantes y asincrónicos.
