@@ -1,0 +1,1 @@
+La programación Reactiva se centra en un paradigma de programación el cual se centra en la propagación automática de cambios de estado. Un enfoque común en la programación reactiva es el uso de observables, donde los cambios en los datos se transmiten automáticamente a través de observadores. 
