@@ -1,37 +1,25 @@
-# Frameworks reactivos
-La programación Reactiva es muy popular, existen varios frameworks y bibliotecas que han surgido para facilitar su implementación en diferentes lenguajes de programación. 
+# Frameworks Reactivos 
+La Programación Reactiva se ha convertido en un paradigma muy popular, existen varios frameworks y bibliotecas que han surgido para facilitar su implementación en diferentes lenguajes de programación. 
 
 ## ¿Qué son los Frameworks reactivos?
-Los frameworks de programación reactiva son conjuntos de herramientas, bibliotecas y patrones de diseño que facilitan la implementación de principios y prácticas de programación reactiva en el desarrollo de software. Estos frameworks proporcionan abstracciones y utilidades específicas para trabajar con flujos de datos asincrónicos, eventos y observables. Algunos de los frameworks más conocidos y utilizados en el contexto de la programación reactiva incluyen:
-
-En cada framework de programación reactiva se llaman de una forma distinta, pero básicamente son un conjunto de hilos donde se van a ejecutar las operaciones, y unas reglas que optimizan su uso para ser lo más eficientes posibles.
+Los frameworks de Programación Reactiva son conjuntos de herramientas, bibliotecas y patrones de diseño los cuales facilitan el desarrollo de principios y prácticas de Programación Reactiva en el desarrollo de software, también proporcionan abstracciones y utilidades específicas para trabajar con flujos de datos asincrónicos, eventos y observables. A cada framework se llama de una forma distinta, pero básicamente son un conjunto de hilos donde se van a ejecutar operaciones y reglas que nos permitirán optimizar su uso, esto con la finalidad de ser lo más eficientes posibles.
 
 ## ¿Cuáles son los Frameworks más utilizados?
+### ▸ RxJava (Java): 
+RxJava es una extensión de Java, esta librería trata de facilitar la programación asíncrona y basada en eventos mediante el uso de Observables. Se basa en el patrón Observer al que se le añade operadores que nos permitirán componer distintos Observables.
 
-La programación reactiva se ha vuelto cada vez más popular, y varios frameworks y bibliotecas han surgido para facilitar su implementación en diferentes lenguajes de programación. Aquí hay algunos de los frameworks y bibliotecas más utilizados en el contexto de la programación reactiva:
+### ▸ RxJS (JavaScript): 
+RxJS es la biblioteca reactiva para JavaScript, esta hace uso de obvservables que hacen más fácil la creación de código asincrono o basado en callbacks. Comunmente es utilizado en entornos de desarrollo frontend, especialmente con frameworks como Angular. Proporciona un conjunto de operadores para trabajar con flujos de datos asincrónicos.
 
-### RxJava (Java): 
-RxJava es una extensión de Java que implementa el patrón Observable para componer secuencias de eventos asincrónicos y basa su diseño en los principios de la programación reactiva.
+### ▸ Project Reactor (Java): 
+Project Reactor es una biblioteca Reactiva para Java, esta se suele utilizar comúnmente con Spring Framework. Proporciona soporte para programación reactiva en aplicaciones basadas en Spring.
 
-### RxJS (JavaScript): 
-RxJS es la biblioteca reactiva para JavaScript, y se utiliza comúnmente en entornos de desarrollo frontend, especialmente con frameworks como Angular. Proporciona un conjunto de operadores para trabajar con flujos de datos asincrónicos.
+### ▸ ReactiveX (Varios lenguajes): 
+ReactiveX es una biblioteca que implementa la Programación Reactiva en varios lenguajes. Proporciona una interfaz consistente para trabajar con flujos de datos asincrónicos, es una combinación de las mejores ideas del patrón Observer, el patrón Iterator y la programación funcional Reactiva. A continuación se dará a conocer algunos de los lenguajes poseen una librería basada en ReactiveX: Java (RxJava), JavaScript (RxJS), C# ( Rx.NET), C# Unity (UnitRx), Scala (RxScala), C++ (RxCpp), Lua (RxLua), Ruby (Rx.rb), Python (RxPY), PHP (RxPHP)
 
-### Project Reactor (Java): 
-Project Reactor es una biblioteca reactiva para Java que se utiliza con Spring Framework. Proporciona soporte para programación reactiva en aplicaciones de Spring.
+### ▸ Akka (Scala/Java): 
+Akka es un toolkit y runtime que sirve para construir sistemas concurrentes y distribuidos basados en el modelo de actores, este se encarga de realizar las tareas más complejas como: crear hilos, manejar condiciones raras, enviar y recibir mensajes, le deja al actor la tarea de procesar el mensaje. Akka busca el desarrollo simple de aplicaciones escalables y multihilo.
 
-### ReactiveX (Varios lenguajes): 
-ReactiveX (también conocido como Rx) es una biblioteca que implementa la programación reactiva en varios lenguajes, incluyendo Java, JavaScript, C#, y otros. Proporciona una interfaz consistente para trabajar con flujos de datos asincrónicos.
 
-### Akka (Scala/Java): 
-Akka es un toolkit y runtime para construir sistemas concurrentes y distribuidos basados en el modelo de actores. Utiliza conceptos de programación reactiva y es compatible con Scala y Java.
-
-### Vert.x (Java/JavaScript/Groovy): 
-Vert.x es un toolkit para construir aplicaciones reactivas en la JVM que admiten varios lenguajes, incluyendo Java, JavaScript y Groovy. Permite la creación de sistemas reactivos y escalables.
-
-### Spring Reactor (Java): 
-Spring Reactor es una parte del ecosistema Spring y proporciona soporte para programación reactiva en aplicaciones de Spring, junto con Project Reactor.
-
-### Akka Streams (Scala/Java): 
-Akka Streams es una parte del framework Akka que se centra en la manipulación y procesamiento de flujos de datos de manera reactiva.
-
-Estos son solo algunos ejemplos, y la popularidad de los frameworks puede variar según el lenguaje y el contexto de desarrollo. Al elegir un framework para programación reactiva, es importante considerar la compatibilidad con el lenguaje de programación que estás utilizando, así como la comunidad, la documentación y las características específicas proporcionadas por cada herramienta.
+### ▸ Vert.x (Java/JavaScript/Groovy/Ruby/Python): 
+Vert.x es un framework para el desarrollo de aplicación orientadas a eventos que se ejecuta en la máquina virtual de Java. Al ser Polyglot, las aplicaciones pueden ser escritas en Java, JavaScript, Groovy, Ruby o Python. Esta hecho para que sea fácil de escalar y soporte a tolerancia a fallos.
