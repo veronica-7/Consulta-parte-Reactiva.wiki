@@ -1,8 +1,27 @@
 # Operadores
 ## Qué son los operadores?
-En la programación reactiva, los operadores son funciones que se utilizan para manipular y transformar secuencias de datos asincrónicos, como flujos de eventos o streams. Estos operadores permiten realizar diversas operaciones en los datos que fluyen a través de los flujos de eventos, como filtrar, mapear, combinar, agrupar, etc.
+Los operadores son funciones que se utilizan para manipular y transformar secuencias de datos asincrónicos como flujos de eventos. Estos operadores permiten realizar diversas operaciones en los datos que fluyen a través de los flujos de eventos, como filtrar, mapear, combinar, agrupar, etc.
 
-Estos operadores se pueden clasificar en dos categorías principales: operadores de transformación y operadores de combinación.
+Existen muchas categorías en las que se clasifican estos operadores, sim embargo, dos de ellas son las que tiene una mayor relevancia: operadores de transformación y operadores de combinación
+
+## 1. Operadores de combinación
+
+## 2. Operadores de transformación.
+
+## 3. Operadores de creación.
+
+## 4. Operadores de filtrado. 
+
+## 5. Operadores de multidifusión.
+
+## 6. Operadores de manejo de errores.
+
+## 7. Operadores de utilidad.
+
+## 8. Operadores de condicionales y booleanos.
+
+## 9. Operadores de matemáticos.
+
 
 ## Operadores de Transformación
 ### map:
