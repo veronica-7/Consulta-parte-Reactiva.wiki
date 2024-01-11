@@ -17,7 +17,8 @@ Puede aplanar flujos anidados, si un elemento del flujo original emite un nuevo 
 ### ▸ switchMap: 
 Transforma y aplana flujos de datos. Procesa y emite elementos de un solo flujo a la vez, si llega un nuevo elemento antes de que se complete el procesamiento del elemento actual, se cambia al nuevo flujo y se cancela el anterior.
 
-### ▸ scan: Realiza una acumulación secuencial de los elementos de un flujo aplicando una función acumulativa.
+### ▸ scan: 
+Realiza una acumulación secuencial de los elementos de un flujo aplicando una función acumulativa.
 
 ## Operadores de Combinación:
 ### ▸ merge: 
